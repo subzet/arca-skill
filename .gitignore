@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+.DS_Store
+
+# Sensitive user data (stored in ~/.arca)
+cuit.txt
+arca.key
+arca.crt
+arca.csr
+afipsdk_access_token.txt
+puntos_de_venta.txt
+config.json

@@ -1,0 +1,22 @@
+{
+  "name": "arca-invoicing",
+  "version": "1.0.0",
+  "description": "Electronic invoicing for Argentina's tax authority (ARCA)",
+  "type": "module",
+  "bin": {
+    "arca-cli": "./src/cli.ts"
+  },
+  "scripts": {
+    "build": "tsc",
+    "setup": "tsx src/setup.ts",
+    "cli": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@afipsdk/afip.js": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
